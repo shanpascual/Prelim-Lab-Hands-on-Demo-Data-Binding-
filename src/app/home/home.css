@@ -1,0 +1,176 @@
+/* Global Body */
+body {
+  background: linear-gradient(135deg, #4f7cff, #6bb8ff);
+  font-family: 'Inter', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* CV Container */
+.cv-container {
+  max-width: 900px;
+  width: 90%;
+  margin: 40px auto;
+  padding: 35px 40px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+
+/* with profile picture */
+.cv-header .header-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #7B1E2E;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.cv-header .name {
+  font-size: 36px;
+  font-weight: 700;
+  color: #7B1E2E;
+  margin: 0;
+}
+
+.contact-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  font-size: 16px;
+  margin-top: 15px;
+}
+
+.contact-item a {
+  color: #7B1E2E;
+  text-decoration: none;
+}
+
+.contact-item a:hover {
+  text-decoration: underline;
+}
+
+.divider {
+  width: 80px;
+  height: 3px;
+  background: #7B1E2E;
+  margin: 15px auto 0 auto;
+  border-radius: 2px;
+}
+
+.cv-header {
+  text-align: center;
+}
+
+.name {
+  font-size: 36px;
+  font-weight: 700;
+  color: #7B1E2E;
+  margin-bottom: 10px;
+}
+
+.contact-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.contact-item a {
+  color: #7B1E2E;
+  text-decoration: none;
+}
+
+.contact-item a:hover {
+  text-decoration: underline;
+}
+
+.divider {
+  width: 80px;
+  height: 3px;
+  background: #7B1E2E;
+  margin: 0 auto;
+  border-radius: 2px;
+}
+
+/* Section Titles */
+.section-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #7B1E2E;
+  margin-bottom: 15px;
+  text-align: left;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 6px;
+}
+
+/* Profile Section */
+.profile-text {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 30px;
+  text-align: justify;
+}
+
+/* Skills Section */
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+.skills-column {
+  flex: 1;
+  min-width: 250px;
+}
+
+.skills-list {
+  list-style: disc inside;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  padding-left: 0;
+}
+
+/* Technical Skills */
+.tech-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.tech-category {
+  flex: 1;
+  min-width: 250px;
+}
+
+.category-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #7B1E2E;
+  margin-bottom: 8px;
+}
+
+.tech-items {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #444;
+}
